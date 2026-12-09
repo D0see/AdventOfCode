@@ -70,7 +70,7 @@ outerwhile: while (true) {
 
     for (const [index, color] of bestNextColorOrdered.entries()) {
 
-        if ([0, undefined].includes(mapOfInstructionsLeft[color])) continue;
+        if (!mapOfInstructionsLeft[color]) continue;
 
         result2 += bestNextColorOrdered.length - index; 
 
