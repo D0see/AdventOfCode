@@ -8,7 +8,7 @@ const rawInput = fs.readFileSync("./adventOfCode1Input.txt", {
 
 const inputArr = rawInput.split('\r\n');
 
-// #region part
+// #region part 1
 
 const map = inputArr.reduce((acc, val) => {
     acc[val] ? acc[val]++ : acc[val] = 1;
